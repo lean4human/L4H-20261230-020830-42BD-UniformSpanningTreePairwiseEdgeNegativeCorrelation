@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "With one vertex the spanning tree is empty and no distinct pair is available.",
+      "clause": "domain",
+      "conclusion": "The statement therefore refers to the uniform spanning tree of the original graph.",
+      "definitions": "A spanning tree is the graph on the same full vertex type having the chosen edges and satisfying the tree property.",
+      "dependencies": "Connectedness and finiteness give existence of a spanning tree on the full vertex set.",
+      "hypotheses": "The original graph must be connected; the tested edges must belong to its edge set.",
+      "nonvacuity": "A three-vertex path is connected and contains two distinct edges and a spanning tree.",
+      "quantifiers": "The assertion ranges over all finite simple graphs on the finite type and requires connectedness.",
+      "scope_and_credit": "The domain is exactly the connected simple-graph interpretation of the Garden spanning-tree sentence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The three edges of a triangle have three different spanning-tree outcomes, one per possible omitted edge.",
+      "clause": "selection",
+      "conclusion": "Each spanning tree is counted once, giving a single total for the sampling distribution.",
+      "definitions": "Each candidate must be a subset of the original edge set and a tree with the full vertex type.",
+      "dependencies": "The tree property on the same vertex type imposes both acyclicity and spanning connectedness.",
+      "hypotheses": "Trees are both connected and acyclic and the full graph is connected for sampling.",
+      "nonvacuity": "In a connected graph a bridge occurs in every spanning tree and is included in the same count.",
+      "quantifiers": "All spanning edge sets containing the prescribed subset enter the count with equal weight.",
+      "scope_and_credit": "The sampled objects agree with the spanning-tree case in Pemantle and the Garden discussion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Membership of a single edge or element twice is outside the stated pairwise assertion.",
+      "clause": "pair",
+      "conclusion": "The pair in the joint count is exactly the pair used for the individual counts.",
+      "definitions": "Each singleton counts outcomes containing that element; the pair counts outcomes containing both.",
+      "dependencies": "The same set membership tests apply to all the sampled edge sets or bases.",
+      "hypotheses": "The elements lie in the edge set or matroid ground set as applicable and the two labels differ.",
+      "nonvacuity": "The triangle has adjacent distinct edges, and the reviewed matroid tests also admit parallel ground elements.",
+      "quantifiers": "The pair ranges over any two different eligible elements after the finite structure is fixed.",
+      "scope_and_credit": "This is the pairwise assertion cited in the associated paragraph of the Garden discussion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An element present in every outcome gives equality with its second marginal on both sides.",
+      "clause": "comparison",
+      "conclusion": "Multiplying the joint and marginal comparison by the square of the total gives precisely the Lean formula.",
+      "definitions": "The probability factors are obtained by dividing the corresponding counts by the total number of outcomes.",
+      "dependencies": "The mathematical conversion uses positive total count and does not require positive joint count.",
+      "hypotheses": "There is at least one spanning tree in the connected finite graph and at least one basis in any finite matroid.",
+      "nonvacuity": "The three spanning trees of the triangle give products three and four, a strict example.",
+      "quantifiers": "For each eligible pair the comparison is imposed after the graph or matroid and both elements are fixed.",
+      "scope_and_credit": "The finite count form is the stated pairwise consequence of the cited association results.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d86998f629a5edc466a7402243e43967446018f9463c276ed9268ab94ae4b508",
+  "repository": "lean4human/L4H-20261230-020830-42BD-UniformSpanningTreePairwiseEdgeNegativeCorrelation",
+  "reviewer_operation": "site-review-ny2LZNYCvkWJYe_fG0Cj2U8woOn0X4DROHvwQEVdju8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The discussion substitutes spanning trees for forests. On a finite connected graph the target counts precisely connected acyclic edge sets on the entire vertex type. Tutte is credited for the pairwise identity and Feder and Mihail for the stronger association theorem. The pinned text, decoded bilingual statement and Lean use the same hypothesis and conclusion. Each assigned clause was compared with the cited source.",
+  "source_digest": "cd078ff0e1897ac06785d1959a2392fd2c26c92e36a5f4ff5d55099deb05be7d",
+  "target_id": "proposition"
+}
