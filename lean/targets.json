@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "798fa00d8b28d5dcc855b25e46b28f6c82bcb9e9198443609d93f699005e1b36",
-      "source": {
-        "revision": "ebb1c9d9f035bcccd6b23c5fe70a91c1260ee674",
-        "path": "README.md",
-        "sha256": "cd078ff0e1897ac06785d1959a2392fd2c26c92e36a5f4ff5d55099deb05be7d",
-        "authors": [
-          "W. T. Tutte"
-        ],
-        "locator": "Open Problem Garden 1757, discussion, paragraph two, spanning tree sentence",
-        "prior_credit": "Kahn credits the pairwise result to W. T. Tutte, building on electrical network theory. Purbhoo identifies the earlier identity of Tutte. The Garden cites Tomás Feder and Milena Mihail for the stronger negative association theorem."
-      },
       "reading": {
         "en": {
           "statement": "Let $T$ be a uniformly random spanning tree of a finite connected simple graph $G$. For any two distinct edges $e,f$ of $G$, $\\Pr(e,f\\in T)\\le\\Pr(e\\in T)\\Pr(f\\in T)$.",
@@ -35,7 +23,43 @@
           "title": "均匀随机生成树中两条不同边的负相关性",
           "value": "当入选的边必须连通所有顶点时，这个已知结果给出了相应的概率比较。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "If an edge is a bridge it occurs in every spanning tree. A graph with fewer than two edges has no pair.",
+        "correspondence": {
+          "conclusion": "Let $T$ be a uniformly random spanning tree of a finite connected simple graph $G$. For any two distinct edges $e,f$ of $G$, $\\Pr(e,f\\in T)\\le\\Pr(e\\in T)\\Pr(f\\in T)$.",
+          "correspondence": "Multiplying by the square of the positive tree count gives the displayed product comparison in counts.",
+          "definitions": "The graph built from each counted subset retains the original vertex type. Being a tree on that type enforces both connectedness and acyclicity.",
+          "hypotheses": "A spanning tree is a connected acyclic edge set on all vertices of $G$. Count each such set once. An edge may be a bridge.",
+          "reviewer": "site-review-ny2LZNYCvkWJYe_fG0Cj2U8woOn0X4DROHvwQEVdju8",
+          "scope": "The post explicitly makes the substitution in the opening inequality. Connectedness makes uniform sampling possible. Every edge belongs to some spanning tree, so the joint and conditional formulations agree.",
+          "source_statement": "Let $T$ be a uniformly random spanning tree of a finite connected simple graph $G$. For any two distinct edges $e,f$ of $G$, $\\Pr(e,f\\in T)\\le\\Pr(e\\in T)\\Pr(f\\in T)$."
+        },
+        "dependencies": "Finite simple graphs, edge sets, connectivity, acyclicity and finite cardinalities.",
+        "domains": "Every finite connected simple graph and every pair of distinct edges.",
+        "evidence": {
+          "audit_sha256": "95e4783f928d5c91085ff578297d8ca761edf61fde065947c272985fc2255d4c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d86998f629a5edc466a7402243e43967446018f9463c276ed9268ab94ae4b508"
+        },
+        "nonvacuity": "A triangle admits three spanning trees and three pairs of edges.",
+        "preparer": "site-publication-ebb1c9d9f035bcccd6b23c5fe70a91c1260ee674",
+        "reviewer": "site-review-ny2LZNYCvkWJYe_fG0Cj2U8woOn0X4DROHvwQEVdju8",
+        "source_sha256": "cd078ff0e1897ac06785d1959a2392fd2c26c92e36a5f4ff5d55099deb05be7d",
+        "target_digest": "798fa00d8b28d5dcc855b25e46b28f6c82bcb9e9198443609d93f699005e1b36"
+      },
+      "source": {
+        "authors": [
+          "W. T. Tutte"
+        ],
+        "locator": "Open Problem Garden 1757, discussion, paragraph two, spanning tree sentence",
+        "path": "README.md",
+        "prior_credit": "Kahn credits the pairwise result to W. T. Tutte, building on electrical network theory. Purbhoo identifies the earlier identity of Tutte. The Garden cites Tomás Feder and Milena Mihail for the stronger negative association theorem.",
+        "revision": "ebb1c9d9f035bcccd6b23c5fe70a91c1260ee674",
+        "sha256": "cd078ff0e1897ac06785d1959a2392fd2c26c92e36a5f4ff5d55099deb05be7d"
+      },
+      "state": "ready",
+      "target_digest": "798fa00d8b28d5dcc855b25e46b28f6c82bcb9e9198443609d93f699005e1b36"
     }
   }
 }
